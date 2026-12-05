@@ -1,0 +1,83 @@
+{
+  "source": "code-archive",
+  "artifact": "ObtiCore-Website-main.zip",
+  "capabilities": [
+    {
+      "capability": "frontend code and routes",
+      "source": "React/Vite archive with 23 published content paths",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Port all supplied pages and interactions into the existing TanStack application."
+    },
+    {
+      "capability": "Django inquiry API and validation",
+      "source": "backend/inquiries and frontend environment configuration",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Retain the exact inquiry payload and endpoint configuration; verify live submissions when an approved Django endpoint is configured."
+    },
+    {
+      "capability": "inquiry database schema",
+      "source": "Django Inquiry model and migrations; SQLite locally or PostgreSQL when configured",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Recreate the inquiry schema in Lovable Cloud after the Cloud service is enabled."
+    },
+    {
+      "capability": "existing inquiry records",
+      "source": "Django database; no data export attached",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Request a filtered CSV or JSON inquiry export after the preview; import only sanitized records."
+    },
+    {
+      "capability": "authentication identities and authorization",
+      "source": "No user authentication or role system detected in the supplied site",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "uploaded media bytes",
+      "source": "No media files detected in the archive",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "external API endpoint and callers",
+      "source": "Django POST /api/inquiries/ configured by VITE_API_BASE_URL and VITE_CONTACT_FORM_ENDPOINT",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Keep the endpoint and request payload unchanged; the hosted API URL was not supplied for live verification."
+    },
+    {
+      "capability": "secrets and runtime configuration",
+      "source": "Frontend API URL variables and Django deployment variables documented in the archive",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Configure only the existing provider's required settings through its deployment dashboard before launch verification."
+    },
+    {
+      "capability": "webhooks, callbacks, and schedules",
+      "source": "No webhook, OAuth callback, or scheduled job detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "production cutover",
+      "source": "No production URL or deployment settings supplied",
+      "outcome": "pending",
+      "status": "pending",
+      "next_action": "Retain the current deployment until the existing Django endpoint and inquiry data migration are verified."
+    },
+    {
+      "capability": "end-to-end verification",
+      "source": "Preview and source archive",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Verify all routes, responsive behavior, reduced motion, and one real inquiry submission after the API configuration is available."
+    }
+  ]
+}

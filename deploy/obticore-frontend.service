@@ -1,0 +1,19 @@
+[Unit]
+Description=ObtiCore TanStack frontend
+After=network.target
+
+[Service]
+User=YOUR_LINUX_USER
+Group=www-data
+WorkingDirectory=/var/www/obticore/frontend
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=NITRO_HOST=127.0.0.1
+Environment=NITRO_PORT=3000
+ExecStart=/usr/bin/node .output/server/index.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
